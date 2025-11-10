@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Text → Image Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AI — Text to Image</h1>
+
+    <div class="card input-card">
+      <label for="input">Enter prompt</label>
+      <input id="input" type="text" placeholder="e.g. a lion in space, digital painting" />
+      <div class="row">
+        <button id="btn">Generate Image</button>
+        <button id="reset">Reset</button>
+      </div>
+    </div>
+
+    <div class="card output-card">
+      <div class="image-wrap">
+        <img id="placeholder" src="img.svg" alt="placeholder" />
+        <img id="loading" src="1.load.gif" alt="loading" style="display:none;" />
+        <img id="image" alt="Generated" style="display:none;" />
+      </div>
+
+      <div class="controls">
+        <button id="download">Download</button>
+      </div>
+    </div>
+
+    <p class="note">Note: Replace the placeholder token in <code>script.js</code> with your Hugging Face token. For testing only.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
